@@ -26,6 +26,32 @@ To write a Python program that demonstrates **operator overloading** by overload
 
 ## 💻 Program
 
+File: [`Question-4.py`](Question-4.py)
+
+```python
+# Python OOP: Operator Overloading (Less Than `<`)
+
+class A:
+    def __init__(self, a):
+        self.a = a
+
+    def __lt__(self, o):
+        if self.a < o.a:
+            return "ob1 is less than ob2"
+        else:
+            return "ob2 is less than ob1"
+
+ob1 = A(2)
+ob2 = A(5)
+
+print("ob1 =", ob1.a, ", ob2 =", ob2.a)
+print(ob1 < ob2)
+```
+
 ## Output
 
+![Output of Question-4.py](screenshots/Question-4-output.png)
+
 ## Result
+
+Thus, the Python program demonstrating operator overloading for the less-than (`<`) operator using `__lt__()` was executed successfully and the output was verified.
